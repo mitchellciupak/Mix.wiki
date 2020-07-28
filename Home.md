@@ -8,3 +8,5 @@ Welcome to the Mix wiki!
 [Official Examples](https://github.com/JMPerez/spotify-web-api-js)
 
 [Now Playing Example](https://github.com/jonnyk20/spotify-node-react-starter-kit/blob/master/client/src/App.js)
+
+[Spotify Auth Example](https://github.com/spotify/web-api-auth-examples)
